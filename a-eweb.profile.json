@@ -1,0 +1,30 @@
+{
+  "site": "alishabali",
+  "originalUrl": "https://alishabali.com/",
+  "originalDomain": "alishabali.com",
+  "siteType": "single-page",
+  "industry": "guesthouse-wellness",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Courier Prime (closest Google match to the typewriter slab-mono logotype)", "allowed": ["Courier Prime"], "maxFamilies": 1 },
+  "colours": { "brand": ["#e0284d", "#00bba3"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#21 Vintage / Retro", "supporting": ["#23 Hand-Drawn / Doodle UI"], "layout": ["#28 Bento Editorial"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"] },
+  "notes": [
+    "User: spacing must not exceed 5px -> 4px seams between tiles and sections touching edge to edge",
+    "User: no play/pause buttons, no numbers on slideshows or moving images",
+    "User: Next.js images unoptimized:true, pre-sized WebP in public/img",
+    "Brand coral deepened from #ed2f52 to #e0284d so white header text passes 4.5:1"
+  ]
+}

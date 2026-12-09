@@ -1,0 +1,14 @@
+{
+  "site": "alishabali",
+  "url": "https://alishabali.com",
+  "industry": "guesthouse-wellness",
+  "style": { "primary": "#21 Vintage / Retro", "supporting": ["#23 Hand-Drawn / Doodle UI"], "layout": ["#28 Bento Editorial"], "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Courier Prime"],
+  "palette": ["#e0284d", "#00bba3"],
+  "hero": "split bento: mint typewriter-ledger panel with hand-drawn hut sketch drawing itself, coral and teal tiles, crossfading courtyard photo slideshow filling 7 of 12 columns, 4px white seams",
+  "sections": ["split bento hero", "about bento with carved door, rituals ledger, facility photo tiles", "rooms 2x2 photo mosaic + rate ledger", "wellness treatment list that swaps a large photo", "cafe three-row dish marquee beside menu ledger", "retreat tab switcher with photo panel", "guestbook reviews beside photo and location tile", "booking enquiry form + map", "compact charcoal footer"],
+  "motifs": ["hand-drawn hut line from the logo", "typewriter type-on headings", "4px white seams between tiles"],
+  "components": ["TypewriterHeading", "HutSketch", "TreatmentSwitcher", "DishMarquee", "RetreatTabs", "Guestbook"],
+  "header": "sticky coral bar, original white logo left, menu right, Book now button",
+  "footer": "compact charcoal band, logo + links + contact in one row"
+}

@@ -1,0 +1,331 @@
+{
+  "hero-pool": {
+    "src": "/img/hero-pool.webp",
+    "w": 1400,
+    "h": 1050,
+    "bg": "#7e8261",
+    "mobile": "/img/hero-pool-m.webp"
+  },
+  "hero-garden": {
+    "src": "/img/hero-garden.webp",
+    "w": 1400,
+    "h": 1050,
+    "bg": "#5e5d4b",
+    "mobile": "/img/hero-garden-m.webp"
+  },
+  "hero-entrance": {
+    "src": "/img/hero-entrance.webp",
+    "w": 1400,
+    "h": 1050,
+    "bg": "#787f4c",
+    "mobile": "/img/hero-entrance-m.webp"
+  },
+  "door": {
+    "src": "/img/door.webp",
+    "w": 1200,
+    "h": 900,
+    "bg": "#686147",
+    "mobile": "/img/door-m.webp"
+  },
+  "pool-view": {
+    "src": "/img/pool-view.webp",
+    "w": 1400,
+    "h": 1050,
+    "bg": "#94826a",
+    "mobile": "/img/pool-view-m.webp"
+  },
+  "bamboo": {
+    "src": "/img/bamboo.webp",
+    "w": 1400,
+    "h": 1050,
+    "bg": "#927758",
+    "mobile": "/img/bamboo-m.webp"
+  },
+  "corridor": {
+    "src": "/img/corridor.webp",
+    "w": 1400,
+    "h": 1089,
+    "bg": "#af9f86",
+    "mobile": "/img/corridor-m.webp"
+  },
+  "layurveda-gate": {
+    "src": "/img/layurveda-gate.webp",
+    "w": 1400,
+    "h": 1050,
+    "bg": "#898760",
+    "mobile": "/img/layurveda-gate-m.webp"
+  },
+  "abhyanga": {
+    "src": "/img/abhyanga.webp",
+    "w": 1600,
+    "h": 1200,
+    "bg": "#998774",
+    "mobile": "/img/abhyanga-m.webp"
+  },
+  "shirodhara": {
+    "src": "/img/shirodhara.webp",
+    "w": 1600,
+    "h": 1200,
+    "bg": "#bfae9f",
+    "mobile": "/img/shirodhara-m.webp"
+  },
+  "karna-purana": {
+    "src": "/img/karna-purana.webp",
+    "w": 1600,
+    "h": 1200,
+    "bg": "#b58f79",
+    "mobile": "/img/karna-purana-m.webp"
+  },
+  "sign": {
+    "src": "/img/sign.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#836a69",
+    "mobile": "/img/sign-m.webp"
+  },
+  "exterior": {
+    "src": "/img/exterior.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#8a9180",
+    "mobile": "/img/exterior-m.webp"
+  },
+  "guest-room": {
+    "src": "/img/guest-room.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#c49c78",
+    "mobile": "/img/guest-room-m.webp"
+  },
+  "pool-small": {
+    "src": "/img/pool-small.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#a1a488",
+    "mobile": "/img/pool-small-m.webp"
+  },
+  "garden": {
+    "src": "/img/garden.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#6d6a51",
+    "mobile": "/img/garden-m.webp"
+  },
+  "room-twin-orange": {
+    "src": "/img/room-twin-orange.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#caaa97",
+    "mobile": "/img/room-twin-orange-m.webp"
+  },
+  "room-double-blue": {
+    "src": "/img/room-double-blue.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#a9afb0",
+    "mobile": "/img/room-double-blue-m.webp"
+  },
+  "room-bath": {
+    "src": "/img/room-bath.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#a09085",
+    "mobile": "/img/room-bath-m.webp"
+  },
+  "room-twin-yellow": {
+    "src": "/img/room-twin-yellow.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#cbb197",
+    "mobile": "/img/room-twin-yellow-m.webp"
+  },
+  "therapy-room": {
+    "src": "/img/therapy-room.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#a0915d",
+    "mobile": "/img/therapy-room-m.webp"
+  },
+  "waiting-room": {
+    "src": "/img/waiting-room.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#957f63",
+    "mobile": "/img/waiting-room-m.webp"
+  },
+  "layurveda-shop": {
+    "src": "/img/layurveda-shop.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#a4874e",
+    "mobile": "/img/layurveda-shop-m.webp"
+  },
+  "welcome-drink": {
+    "src": "/img/welcome-drink.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#956551",
+    "mobile": "/img/welcome-drink-m.webp"
+  },
+  "chef": {
+    "src": "/img/chef.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#a1927a",
+    "mobile": "/img/chef-m.webp"
+  },
+  "yoga": {
+    "src": "/img/yoga.webp",
+    "w": 386,
+    "h": 600,
+    "bg": "#857548",
+    "mobile": "/img/yoga-m.webp"
+  },
+  "energy-reading": {
+    "src": "/img/energy-reading.webp",
+    "w": 450,
+    "h": 600,
+    "bg": "#83746f",
+    "mobile": "/img/energy-reading-m.webp"
+  },
+  "tripadvisor": {
+    "src": "/img/tripadvisor.webp",
+    "w": 954,
+    "h": 375,
+    "bg": "#dfe8db"
+  },
+  "chai-masala": {
+    "src": "/img/chai-masala.webp",
+    "w": 960,
+    "h": 720,
+    "bg": "#aa9476"
+  },
+  "scrambled-eggs": {
+    "src": "/img/scrambled-eggs.webp",
+    "w": 900,
+    "h": 675,
+    "bg": "#978268"
+  },
+  "sarasvatea-tall": {
+    "src": "/img/sarasvatea-tall.webp",
+    "w": 600,
+    "h": 800,
+    "bg": "#a27d5c",
+    "mobile": "/img/sarasvatea-tall-m.webp"
+  },
+  "crepe": {
+    "src": "/img/crepe.webp",
+    "w": 600,
+    "h": 450,
+    "bg": "#ddb28d",
+    "mobile": "/img/crepe-m.webp"
+  },
+  "nasi-goreng": {
+    "src": "/img/nasi-goreng.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#e2c28a"
+  },
+  "mie-bakso": {
+    "src": "/img/mie-bakso.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#816659"
+  },
+  "mie-godhog": {
+    "src": "/img/mie-godhog.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#846c5a"
+  },
+  "spaghetti-pesto": {
+    "src": "/img/spaghetti-pesto.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#c6ba85"
+  },
+  "spaghetti-tom-yam": {
+    "src": "/img/spaghetti-tom-yam.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#c59e58"
+  },
+  "spaghetti-aglio": {
+    "src": "/img/spaghetti-aglio.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#cfad6c"
+  },
+  "tahu-bhinneka": {
+    "src": "/img/tahu-bhinneka.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#c19070"
+  },
+  "tempe-burger": {
+    "src": "/img/tempe-burger.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#987a5c"
+  },
+  "french-toast": {
+    "src": "/img/french-toast.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#d4ad87"
+  },
+  "scrambled-small": {
+    "src": "/img/scrambled-small.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#978269"
+  },
+  "anahata-juice": {
+    "src": "/img/anahata-juice.webp",
+    "w": 225,
+    "h": 300,
+    "bg": "#9a8752"
+  },
+  "svadhisthana-juice": {
+    "src": "/img/svadhisthana-juice.webp",
+    "w": 225,
+    "h": 300,
+    "bg": "#945b34"
+  },
+  "sarasvatea": {
+    "src": "/img/sarasvatea.webp",
+    "w": 225,
+    "h": 300,
+    "bg": "#a27d5d"
+  },
+  "mystic-rose": {
+    "src": "/img/mystic-rose.webp",
+    "w": 225,
+    "h": 300,
+    "bg": "#997164"
+  },
+  "summer-juice": {
+    "src": "/img/summer-juice.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#775c56"
+  },
+  "coco-cooler": {
+    "src": "/img/coco-cooler.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#927264"
+  },
+  "chai-tea": {
+    "src": "/img/chai-tea.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#aa9476"
+  },
+  "salted-lassie": {
+    "src": "/img/salted-lassie.webp",
+    "w": 300,
+    "h": 225,
+    "bg": "#7c5b55"
+  }
+}
